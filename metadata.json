@@ -1,0 +1,6 @@
+{
+  "name": "AgriVision AI",
+  "description": "Intelligent crop disease detection, real-time weather risk monitoring, and bilingual AI agronomy platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
